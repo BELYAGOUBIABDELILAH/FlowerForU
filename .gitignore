@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+video/
+*.mp4
+*.part.mp4
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
